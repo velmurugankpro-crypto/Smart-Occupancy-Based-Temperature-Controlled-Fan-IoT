@@ -1,0 +1,7 @@
+Copyright (c) 2026 Velmurugan K
+
+All Rights Reserved.
+
+This project and its source code may not be copied, modified, distributed, or used for commercial or educational purposes without explicit written permission from the author.
+
+Unauthorized use, reproduction, or distribution of this project is strictly prohibited.
